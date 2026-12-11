@@ -4,7 +4,7 @@
 
 | Formula | Description |
 |---|---|
-| `jtdict` | [dict-cli](https://github.com/jurassicteddy/dict-cli): command-line interface for macOS Dictionary.app. Installs the `jtdict` command. |
+| `jtdict` | [jtdict](https://github.com/jurassicteddy/jtdict): command-line interface for macOS Dictionary.app. Installs the `jtdict` command. |
 
 ## Install
 
@@ -25,4 +25,4 @@ brew untap jurassicteddy/tap
 ## Releasing a new version
 
 In `Formula/jtdict.rb`, set `tag` and `revision` to the new release of
-`dict-cli`, then commit and push.
+`jtdict`, then commit and push.
