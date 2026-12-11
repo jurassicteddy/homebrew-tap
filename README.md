@@ -10,11 +10,7 @@
 
 Needs Xcode.
 
-> Installing works only once this repository and `dict-cli` are public. Homebrew
-> downloads source in a sandbox that cannot use your GitHub sign-in.
-
 ```sh
-brew tap jurassicteddy/tap
 brew install jurassicteddy/tap/jtdict
 ```
 
@@ -28,5 +24,5 @@ brew untap jurassicteddy/tap
 
 ## Releasing a new version
 
-In `Formula/jtdict.rb`, set `revision` to the new commit of `dict-cli` and
-`version` to match `Sources/DictCore/Version.swift`, then commit and push.
+In `Formula/jtdict.rb`, set `tag` and `revision` to the new release of
+`dict-cli`, then commit and push.
