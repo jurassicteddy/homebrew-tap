@@ -4,7 +4,7 @@
 
 | Formula | Description |
 |---|---|
-| `jtdict` | [dict-cli](https://github.com/jurassicteddy/dict-cli): command-line interface for macOS Dictionary.app. Installs the `dict` command. |
+| `jtdict` | [dict-cli](https://github.com/jurassicteddy/dict-cli): command-line interface for macOS Dictionary.app. Installs the `jtdict` command. |
 
 ## Install
 
@@ -17,9 +17,6 @@ Needs Xcode.
 brew tap jurassicteddy/tap
 brew install jurassicteddy/tap/jtdict
 ```
-
-`jtdict` cannot be installed together with Homebrew's `dict` formula, because
-both provide a `dict` command.
 
 ## Update and uninstall
 
