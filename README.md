@@ -8,11 +8,13 @@
 
 ## Install
 
-Needs Xcode. While the repositories are private, git on your Mac must be signed
-in to a GitHub account that can read them.
+Needs Xcode.
+
+> Installing works only once this repository and `dict-cli` are public. Homebrew
+> downloads source in a sandbox that cannot use your GitHub sign-in.
 
 ```sh
-brew tap jurassicteddy/tap https://github.com/jurassicteddy/homebrew-tap.git
+brew tap jurassicteddy/tap
 brew install jurassicteddy/tap/jtdict
 ```
 
