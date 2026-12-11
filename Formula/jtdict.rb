@@ -2,8 +2,8 @@ class Jtdict < Formula
   desc "Command-line interface for macOS Dictionary.app"
   homepage "https://github.com/jurassicteddy/jtdict"
   url "https://github.com/jurassicteddy/jtdict.git",
-      tag:      "v0.1.0",
-      revision: "98a4c9c9a4125f90eff515668dab6ae1a5dda8ba"
+      tag:      "v0.1.1",
+      revision: "f02237c833f706619fc6436c3e781f2337c32c2d"
   license "MIT"
   head "https://github.com/jurassicteddy/jtdict.git", branch: "main"
 
